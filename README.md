@@ -54,7 +54,7 @@
 ### 04 · Connect · Kết nối
 
 <p align="left">
-  <a href="https://github.com/phtun206"><img src="https://img.shields.io/badge/GitHub-@phtun206-0B1221?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub" /></a>&nbsp;<a href="mailto:your.email@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0B1221?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>&nbsp;<a href="https://www.facebook.com/naruto.baco.124/"><img src="https://img.shields.io/badge/Facebook-Ph%E1%BA%A1m_Anh_Tu%E1%BA%A5n-0B1221?style=for-the-badge&logo=facebook&logoColor=38BDF8" alt="Facebook" /></a>&nbsp;<a href="https://www.instagram.com/phtun_206/"><img src="https://img.shields.io/badge/Instagram-@phtun__206-0B1221?style=for-the-badge&logo=instagram&logoColor=F3D58D" alt="Instagram" /></a>
+  <a href="https://github.com/phtun206"><img src="https://img.shields.io/badge/GitHub-@phtun206-0B1221?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub" /></a>&nbsp;<a href="mailto:atuanbao@gmail.com"><img src="https://img.shields.io/badge/Email-atuanbao%40gmail.com-0B1221?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>&nbsp;<a href="https://www.facebook.com/naruto.baco.124/"><img src="https://img.shields.io/badge/Facebook-Ph%E1%BA%A1m_Anh_Tu%E1%BA%A5n-0B1221?style=for-the-badge&logo=facebook&logoColor=38BDF8" alt="Facebook" /></a>&nbsp;<a href="https://www.instagram.com/phtun_206/"><img src="https://img.shields.io/badge/Instagram-@phtun__206-0B1221?style=for-the-badge&logo=instagram&logoColor=F3D58D" alt="Instagram" /></a>
 </p>
 
 <br/>
