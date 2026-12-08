@@ -54,10 +54,7 @@
 ### 04 · Connect · Kết nối
 
 <p align="left">
-  <a href="https://github.com/phtun206"><img src="https://img.shields.io/badge/GitHub-@phtun206-0B1221?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub" /></a>&nbsp;<a href="https://github.com/phtun206/uav-air-quality-monitoring-drone"><img src="https://img.shields.io/badge/UAV_Research_Project-Explore-0B1221?style=for-the-badge&logo=blueprint&logoColor=38BDF8" alt="UAV Research Project" /></a>&nbsp;<a href="https://github.com/phtun206/indoor-air-quality-monitoring-system"><img src="https://img.shields.io/badge/AirGuard_STM32_IoT-Explore-0B1221?style=for-the-badge&logo=stmicroelectronics&logoColor=10B981" alt="AirGuard STM32 Project" /></a>
-  <!-- Để thêm Email hoặc LinkedIn cá nhân, bỏ comment 2 dòng dưới và thay link thật của bạn:
-  &nbsp;<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0B1221?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>&nbsp;<a href="https://www.linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1221?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  -->
+  <a href="https://github.com/phtun206"><img src="https://img.shields.io/badge/GitHub-@phtun206-0B1221?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub" /></a>&nbsp;<a href="mailto:your.email@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0B1221?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" /></a>&nbsp;<a href="https://www.facebook.com/naruto.baco.124/"><img src="https://img.shields.io/badge/Facebook-Ph%E1%BA%A1m_Anh_Tu%E1%BA%A5n-0B1221?style=for-the-badge&logo=facebook&logoColor=38BDF8" alt="Facebook" /></a>&nbsp;<a href="https://www.instagram.com/phtun_206/"><img src="https://img.shields.io/badge/Instagram-@phtun__206-0B1221?style=for-the-badge&logo=instagram&logoColor=F3D58D" alt="Instagram" /></a>
 </p>
 
 <br/>
