@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Phạm Anh Tuấn — Embedded Systems, Control & Automation Engineer">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes rfPulse {
+        0% { opacity: 0.42; }
+        50% { opacity: 0.12; }
+        100% { opacity: 0.42; }
+      }
+      .dot-live { animation: pulseDot 2.4s ease-in-out infinite; }
+      .rf-ring-1 { animation: rfPulse 3.6s ease-in-out infinite; }
+      .rf-ring-2 { animation: rfPulse 3.6s ease-in-out 1.2s infinite; }
+    </style>
+
+    <radialGradient id="bgGrad" cx="76%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#13203A"/>
+      <stop offset="52%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#060A13"/>
+    </radialGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="55%" stop-color="#F3D58D"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="cyanFade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#94A3B8" fill-opacity="0.11"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Obsidian Canvas -->
+  <rect x="0" y="0" width="1200" height="310" rx="16" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="310" rx="16" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="1198" height="308" rx="15" fill="none" stroke="url(#goldBorder)" stroke-width="1.5"/>
+
+  <!-- Precision Corner Fiducials -->
+  <g stroke="#D4AF37" stroke-width="1.6" stroke-opacity="0.72" fill="none">
+    <path d="M 18 34 L 18 18 L 34 18"/>
+    <path d="M 1166 18 L 1182 18 L 1182 34"/>
+    <path d="M 18 276 L 18 292 L 34 292"/>
+    <path d="M 1166 292 L 1182 292 L 1182 276"/>
+  </g>
+
+  <!-- Subtle Right-Side Gold PCB Traces & Aerospace RF Emblem -->
+  <g fill="none">
+    <!-- Concentric RF Telemetry Arcs -->
+    <circle cx="995" cy="155" r="118" stroke="#38BDF8" stroke-width="0.9" stroke-opacity="0.16" stroke-dasharray="4 6"/>
+    <circle cx="995" cy="155" r="90" stroke="#D4AF37" stroke-width="1.0" stroke-opacity="0.22" class="rf-ring-2"/>
+    <circle cx="995" cy="155" r="64" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.30" class="rf-ring-1"/>
+
+    <!-- Fine 45-degree Gold PCB Routing Traces -->
+    <g stroke="#D4AF37" stroke-width="1.25" stroke-opacity="0.34" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 790 66 L 860 66 L 892 98 L 938 98"/>
+      <path d="M 812 88 L 852 88 L 882 118 L 936 118"/>
+      <path d="M 805 244 L 866 244 L 896 214 L 938 214"/>
+      <path d="M 828 222 L 862 222 L 888 196 L 936 196"/>
+      <path d="M 1052 98 L 1094 98 L 1126 66 L 1164 66"/>
+      <path d="M 1054 118 L 1104 118 L 1134 88 L 1164 88"/>
+      <path d="M 1052 214 L 1098 214 L 1128 244 L 1164 244"/>
+      <path d="M 1054 196 L 1106 196 L 1132 222 L 1164 222"/>
+      <path d="M 995 36 L 995 96"/>
+      <path d="M 995 214 L 995 274"/>
+    </g>
+
+    <!-- Gold Via Pads -->
+    <g fill="#0B1221" stroke="#D4AF37" stroke-width="1.5" stroke-opacity="0.58">
+      <circle cx="790" cy="66" r="3.5"/>
+      <circle cx="812" cy="88" r="3.2"/>
+      <circle cx="805" cy="244" r="3.5"/>
+      <circle cx="828" cy="222" r="3.2"/>
+      <circle cx="1164" cy="66" r="3.5"/>
+      <circle cx="1164" cy="244" r="3.5"/>
+      <circle cx="995" cy="36" r="3.5"/>
+      <circle cx="995" cy="274" r="3.5"/>
+    </g>
+
+    <!-- Center Precision MCU / Quadcopter Monogram -->
+    <rect x="945" y="105" width="100" height="100" rx="14" fill="#0D172B" stroke="url(#cyanFade)" stroke-width="1.6"/>
+    <rect x="955" y="115" width="80" height="80" rx="9" fill="#09101E" stroke="#D4AF37" stroke-width="1.0" stroke-opacity="0.55"/>
+
+    <!-- Subtle Quadcopter X-arms inside MCU die -->
+    <line x1="971" y1="131" x2="1019" y2="179" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.45"/>
+    <line x1="1019" y1="131" x2="971" y2="179" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.45"/>
+    <circle cx="971" cy="131" r="7" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.65"/>
+    <circle cx="1019" cy="131" r="7" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.65"/>
+    <circle cx="971" cy="179" r="7" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.65"/>
+    <circle cx="1019" cy="179" r="7" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.65"/>
+
+    <!-- Monogram Text -->
+    <rect x="977" y="141" width="36" height="28" rx="6" fill="#0B1221" stroke="#D4AF37" stroke-width="1.2"/>
+    <text x="995" y="160" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#F3D58D">PAT</text>
+
+    <!-- Technical Telemetry Readout Below Emblem -->
+    <text x="995" y="294" text-anchor="middle" class="mono" font-size="10" fill="#64748B" letter-spacing="1.8">STM32 · ESP32 · LORA 433MHz · 6-DoF</text>
+  </g>
+
+  <!-- Left-Aligned Editorial Masthead -->
+  <g>
+    <!-- Micro Kicker -->
+    <text x="58" y="64" class="mono" font-size="11.5" font-weight="700" fill="#D4AF37" letter-spacing="2.6">EMBEDDED SYSTEMS  ·  CONTROL &amp; AUTOMATION  ·  UAV &amp; IOT</text>
+
+    <!-- Primary Name -->
+    <text x="56" y="118" class="sans" font-size="44" font-weight="700" fill="#F8FAFC" letter-spacing="0.8">PHẠM ANH TUẤN</text>
+
+    <!-- Handle Pill -->
+    <rect x="464" y="88" width="114" height="30" rx="15" fill="#13203A" stroke="#D4AF37" stroke-width="1.1" stroke-opacity="0.65"/>
+    <text x="521" y="108" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#F3D58D">@phtun206</text>
+
+    <!-- Champagne Gold Accent Rule -->
+    <rect x="58" y="136" width="120" height="2.5" rx="1.25" fill="url(#goldLine)"/>
+
+    <!-- Bilingual Positioning Subtitle -->
+    <text x="58" y="174" class="sans" font-size="16" font-weight="500" fill="#E2E8F0">Bridging bare-metal firmware, Sub-GHz RF telemetry, and real-world electromechanical systems.</text>
+    <text x="58" y="202" class="sans" font-size="14.5" font-weight="400" fill="#94A3B8">Kỹ thuật Điều khiển &amp; Tự động hóa  —  Học viện Công nghệ Bưu chính Viễn thông (PTIT TP.HCM)</text>
+
+    <!-- Bottom Status & Location Strip -->
+    <rect x="58" y="234" width="464" height="34" rx="17" fill="#0F1B31" stroke="#1E3A5F" stroke-width="1.1"/>
+    <circle cx="78" cy="251" r="4.5" fill="#10B981" class="dot-live"/>
+    <text x="93" y="255" class="mono" font-size="11" font-weight="600" fill="#CBD5E1" letter-spacing="0.8">OPEN TO EMBEDDED · IOT · AUTOMATION R&amp;D &amp; INTERNSHIPS</text>
+
+    <rect x="536" y="234" width="214" height="34" rx="17" fill="#0F1B31" stroke="#334155" stroke-width="1.0"/>
+    <text x="643" y="255" text-anchor="middle" class="mono" font-size="11" font-weight="500" fill="#94A3B8" letter-spacing="0.6">HO CHI MINH CITY, VN</text>
+  </g>
+</svg>

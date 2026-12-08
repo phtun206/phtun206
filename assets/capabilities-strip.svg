@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="Core Engineering Capabilities">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    </style>
+    <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09101E"/>
+      <stop offset="50%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#09101E"/>
+    </linearGradient>
+    <linearGradient id="topGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="132" rx="14" fill="url(#stripBg)"/>
+  <rect x="1" y="1" width="1198" height="130" rx="13" fill="none" stroke="url(#topGold)" stroke-width="1.3"/>
+
+  <!-- Vertical Hairline Dividers -->
+  <line x1="300" y1="24" x2="300" y2="108" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/>
+  <line x1="600" y1="24" x2="600" y2="108" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/>
+  <line x1="900" y1="24" x2="900" y2="108" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/>
+
+  <!-- Column 1 -->
+  <text x="32" y="38" class="mono" font-size="10.5" font-weight="700" fill="#D4AF37" letter-spacing="1.6">01 · EMBEDDED FIRMWARE</text>
+  <text x="32" y="72" class="sans" font-size="22" font-weight="700" fill="#F8FAFC">STM32 · ESP32</text>
+  <text x="32" y="100" class="sans" font-size="12.5" fill="#94A3B8">HAL C · FreeRTOS · Low-Level Drivers</text>
+
+  <!-- Column 2 -->
+  <text x="332" y="38" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.6">02 · RF &amp; IOT TELEMETRY</text>
+  <text x="332" y="72" class="sans" font-size="22" font-weight="700" fill="#F8FAFC">LoRa 433 MHz</text>
+  <text x="332" y="100" class="sans" font-size="12.5" fill="#94A3B8">32B CRC-16 · 1.2–1.5 km · MQTT / WSS</text>
+
+  <!-- Column 3 -->
+  <text x="632" y="38" class="mono" font-size="10.5" font-weight="700" fill="#D4AF37" letter-spacing="1.6">03 · UAV &amp; SENSING</text>
+  <text x="632" y="72" class="sans" font-size="22" font-weight="700" fill="#F8FAFC">6-DoF PID · MQ-135</text>
+  <text x="632" y="100" class="sans" font-size="12.5" fill="#94A3B8">ArduCopter V4.7 · 2-Tier EMI Isolation</text>
+
+  <!-- Column 4 -->
+  <text x="932" y="38" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.6">04 · HARDWARE &amp; TOOLS</text>
+  <text x="932" y="72" class="sans" font-size="22" font-weight="700" fill="#F8FAFC">PCB · CAD · Python</text>
+  <text x="932" y="100" class="sans" font-size="12.5" fill="#94A3B8">SolidWorks STL · Power · Electron UI</text>
+</svg>
