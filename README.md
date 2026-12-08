@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/phtun206/phtun206/main/assets/hero-banner.png" alt="Phạm Anh Tuấn — Embedded Systems, Control & Automation Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/phtun206/phtun206/main/assets/hero-banner.png?v=2" alt="Phạm Anh Tuấn — Control & Automation Student | PLC & Microcontrollers" width="100%" />
 </p>
 
 <p align="center">
@@ -8,37 +8,37 @@
 
 ---
 
-### 01 · Engineering Overview · Giới thiệu
+### 01 · About Me · Giới thiệu
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <strong>English</strong><br/><br/>
-      I am <strong>Phạm Anh Tuấn</strong>, a <strong>Control &amp; Automation Engineering</strong> undergraduate at <strong>PTIT HCMC</strong> focused on building reliable, field-tested electromechanical and IoT systems from scratch.<br/><br/>
-      My work spans <strong>bare-metal STM32 &amp; ESP32 firmware</strong>, <strong>Sub-GHz LoRa RF telemetry protocols</strong>, <strong>semiconductor gas sensor calibration</strong>, <strong>EMI-isolated multi-tier hardware</strong>, and real-time desktop/cloud monitoring tools.
+      I am <strong>Phạm Anh Tuấn</strong>, a <strong>Control &amp; Automation Engineering</strong> student at <strong>PTIT HCMC</strong>, working toward becoming a <strong>PLC &amp; Microcontroller Engineer</strong>.<br/><br/>
+      I focus on hands-on learning across <strong>industrial PLC control (Ladder Logic, relay/motor circuits, HMI/SCADA)</strong> and <strong>embedded microcontrollers (STM32, ESP32)</strong> — building practical sensor, LoRa/MQTT telemetry, and monitoring projects to bridge university theory with real-world automation.
     </td>
     <td width="50%" valign="top">
       <strong>Tiếng Việt</strong><br/><br/>
-      Tôi là <strong>Phạm Anh Tuấn</strong>, sinh viên ngành <strong>Kỹ thuật Điều khiển &amp; Tự động hóa</strong> tại <strong>Học viện Công nghệ Bưu chính Viễn thông (PTIT TP.HCM)</strong>, định hướng nghiên cứu và chế tạo hệ thống nhúng – điều khiển hoạt động ổn định ngoài thực tế.<br/><br/>
-      Trọng tâm kỹ thuật của tôi gồm <strong>lập trình vi điều khiển STM32 &amp; ESP32</strong>, <strong>truyền thông vô tuyến tầm xa LoRa 433 MHz</strong>, <strong>hiệu chuẩn cảm biến khí bán dẫn</strong>, <strong>thiết kế phần cứng cách ly nhiễu EMI</strong> và phần mềm giám sát thời gian thực.
+      Mình là <strong>Phạm Anh Tuấn</strong>, sinh viên ngành <strong>Kỹ thuật Điều khiển &amp; Tự động hóa</strong> tại <strong>Học viện Công nghệ Bưu chính Viễn thông (PTIT TP.HCM)</strong>, định hướng trở thành <strong>Kỹ sư lập trình PLC và Vi điều khiển</strong>.<br/><br/>
+      Mình tập trung học và thực hành song song giữa <strong>điều khiển tự động công nghiệp (PLC, mạch điều khiển động cơ/rơ-le, HMI/SCADA)</strong> và <strong>vi điều khiển nhúng (STM32, ESP32)</strong> — tích lũy kinh nghiệm qua các đồ án cảm biến, truyền thông LoRa/MQTT và hệ thống giám sát thực tế.
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/phtun206/phtun206/main/assets/capabilities-strip.png" alt="Core Engineering Capabilities" width="100%" />
+  <img src="https://raw.githubusercontent.com/phtun206/phtun206/main/assets/capabilities-strip.png?v=2" alt="Core PLC & Microcontroller Capabilities" width="100%" />
 </p>
 
 ---
 
-### 02 · Technical Stack · Năng lực Công nghệ
+### 02 · Technical Focus & Stack · Kỹ năng & Định hướng
 
-| Domain · Lĩnh vực | Technologies & Tools · Công nghệ & Công cụ |
+| Domain · Lĩnh vực | Technologies & Focus · Công nghệ & Trọng tâm |
 | :--- | :--- |
-| **MCU & Embedded** | ![STM32](https://img.shields.io/badge/STM32_HAL_C-0B1221?style=flat-square&logo=stmicroelectronics&logoColor=38BDF8) ![ESP32](https://img.shields.io/badge/ESP32_FreeRTOS-0B1221?style=flat-square&logo=espressif&logoColor=D4AF37) ![C](https://img.shields.io/badge/C_%2F_C%2B%2B-0B1221?style=flat-square&logo=cplusplus&logoColor=E2E8F0) ![Arduino](https://img.shields.io/badge/Arduino_%2F_PlatformIO-0B1221?style=flat-square&logo=platformio&logoColor=D4AF37) |
-| **Wireless & Telemetry** | ![LoRa](https://img.shields.io/badge/LoRa_SX1278_433MHz-0B1221?style=flat-square&logoColor=38BDF8) ![MQTT](https://img.shields.io/badge/MQTT_over_WSS-0B1221?style=flat-square&logo=eclipse-mosquitto&logoColor=38BDF8) ![Protocols](https://img.shields.io/badge/SPI_%7C_I2C_%7C_UART_%7C_DShot600-0B1221?style=flat-square&logoColor=E2E8F0) ![CRC16](https://img.shields.io/badge/Binary_CRC--16_CCITT-0B1221?style=flat-square&logoColor=D4AF37) |
-| **Control, UAV & CAD** | ![ArduPilot](https://img.shields.io/badge/ArduPilot_Cascaded_PID-0B1221?style=flat-square&logoColor=D4AF37) ![MATLAB](https://img.shields.io/badge/MATLAB_%2F_Simulink-0B1221?style=flat-square&logoColor=38BDF8) ![SolidWorks](https://img.shields.io/badge/SolidWorks_3D_CAD-0B1221?style=flat-square&logoColor=E2E8F0) ![Power](https://img.shields.io/badge/Power_Electronics_%26_EMI_Design-0B1221?style=flat-square&logoColor=D4AF37) |
-| **Software & Verification** | ![Python](https://img.shields.io/badge/Python_Automation_%26_QA-0B1221?style=flat-square&logo=python&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript_%2F_Web_Serial-0B1221?style=flat-square&logo=javascript&logoColor=D4AF37) ![Electron](https://img.shields.io/badge/Electron_Desktop-0B1221?style=flat-square&logo=electron&logoColor=38BDF8) ![Git](https://img.shields.io/badge/Git_%26_GitHub_CLI-0B1221?style=flat-square&logo=git&logoColor=E2E8F0) |
+| **PLC & Industrial Control** | ![PLC](https://img.shields.io/badge/PLC_Ladder_%2F_FBD-0B1221?style=flat-square&logoColor=D4AF37) ![HMI](https://img.shields.io/badge/HMI_%26_SCADA-0B1221?style=flat-square&logoColor=38BDF8) ![Circuits](https://img.shields.io/badge/Relay_%26_Motor_Control-0B1221?style=flat-square&logoColor=E2E8F0) ![Sensors](https://img.shields.io/badge/Industrial_Sensors_%26_PID-0B1221?style=flat-square&logoColor=D4AF37) |
+| **Microcontrollers & Embedded** | ![STM32](https://img.shields.io/badge/STM32_HAL_C-0B1221?style=flat-square&logo=stmicroelectronics&logoColor=38BDF8) ![ESP32](https://img.shields.io/badge/ESP32_FreeRTOS-0B1221?style=flat-square&logo=espressif&logoColor=D4AF37) ![C](https://img.shields.io/badge/C_%2F_C%2B%2B-0B1221?style=flat-square&logo=cplusplus&logoColor=E2E8F0) ![Arduino](https://img.shields.io/badge/STM32CubeIDE_%2F_PlatformIO-0B1221?style=flat-square&logo=platformio&logoColor=D4AF37) |
+| **Communication & IoT** | ![Protocols](https://img.shields.io/badge/UART_%7C_SPI_%7C_I2C_%7C_Modbus-0B1221?style=flat-square&logoColor=E2E8F0) ![LoRa](https://img.shields.io/badge/LoRa_SX1278_433MHz-0B1221?style=flat-square&logoColor=38BDF8) ![MQTT](https://img.shields.io/badge/MQTT_%26_ThingSpeak_IoT-0B1221?style=flat-square&logo=eclipse-mosquitto&logoColor=38BDF8) ![CRC16](https://img.shields.io/badge/CRC--16_Telemetry-0B1221?style=flat-square&logoColor=D4AF37) |
+| **Engineering Tools** | ![MATLAB](https://img.shields.io/badge/MATLAB_%2F_Simulink-0B1221?style=flat-square&logoColor=38BDF8) ![SolidWorks](https://img.shields.io/badge/SolidWorks_3D_CAD-0B1221?style=flat-square&logoColor=E2E8F0) ![Python](https://img.shields.io/badge/Python_Tools-0B1221?style=flat-square&logo=python&logoColor=38BDF8) ![Power](https://img.shields.io/badge/Power_Electronics_%26_PCB-0B1221?style=flat-square&logoColor=D4AF37) |
 
 ---
 
